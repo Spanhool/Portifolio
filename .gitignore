@@ -1,0 +1,14 @@
+# Capturas de revisão local
+preview/
+
+# Arquivos locais do sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Credenciais e dependências locais
+.env
+.env.*
+!.env.example
+node_modules/
